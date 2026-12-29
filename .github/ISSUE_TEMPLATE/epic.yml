@@ -1,0 +1,44 @@
+name: Epic
+description: A milestone-sized body of work, delivered through sub-issues
+title: "[EPIC] "
+labels: ["type: epic"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The goal. What this epic delivers and why it matters to the product.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in, what is out, and the order to work in. Add the work itself as sub-issues.
+      value: |
+        In:
+        Out:
+        Order:
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: The exit criteria. Observable outcomes that close the epic, as checkboxes.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Epics or issues this one waits on, and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Documents, decision records, the milestone.

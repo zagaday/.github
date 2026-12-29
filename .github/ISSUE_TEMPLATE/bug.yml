@@ -1,0 +1,66 @@
+name: Bug
+description: Something is broken
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is wrong, what you expected instead, and what it breaks for the players.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The shortest path to the problem, with the deck, the number of teams and the rules of the game it needs. Use made-up names.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      description: Where it was seen.
+      options:
+        - dev
+        - beta
+        - rc
+        - prod
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and device
+      description: The build or commit, the device and the OS version.
+      placeholder: 1.0.0-beta.2 (build 143), iPhone 17, iOS 27
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What the fix changes. Say what is out of scope if it is not obvious.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes someone else can check, as checkboxes.
+      value: |
+        - [ ] The steps above give the expected result
+        - [ ] A test fails before the fix and passes after it
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: What blocks this and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Logs without personal data, screenshots, the issue or pull request that caused it, if known.

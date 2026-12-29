@@ -1,0 +1,47 @@
+name: Decision
+description: A choice that ends in a decision record (ADR)
+labels: ["type: decision"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The question to decide, by when, and what waits on the answer.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The options, each with its costs, risks and what it rules out, and the criteria used to compare them.
+      value: |
+        Options:
+        - A:
+        - B:
+
+        Decision criteria:
+        -
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes someone else can check, as checkboxes.
+      value: |
+        - [ ] ADR-NNN is merged with status Accepted
+        - [ ] The ADR index lists it
+        - [ ] Issues affected by the decision are updated
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: What blocks this and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Documents, ADRs this one touches or supersedes, sources.

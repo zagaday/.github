@@ -1,53 +1,36 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/317617529?s=200" width="96" alt="Zagaday logo" />
+  <img src="https://raw.githubusercontent.com/zagaday/.github/main/profile/assets/zagaday-banner-organisation.png" alt="Zagaday: the offline party word game. A Kogut Studios game." width="100%" />
 </p>
 
-<h1 align="center">Zagaday</h1>
+**Zagaday is a party word game for one phone, in development for iOS and Android: teams take turns explaining words against the clock, and the game never needs the internet.**
 
-<p align="center">
-  <b>Party word games, personalized by AI.</b><br/>
-  Word decks generated for <i>your</i> party, <i>your</i> office, <i>your</i> friends — by AI, playable offline forever.
-</p>
+## What it does
+
+- **Shows one word.** The word fills the screen. Swipe right when your team guesses it, left to skip it, until the timer runs out.
+- **Lets you fix a mistake.** After every round the game lists the words of that round, and you can change your mind about any of them before the points count.
+- **Keeps the game fair.** The word on screen when the timer ends still counts. A winner is named only when every team has had the same number of turns, and a tie is played out.
+- **Brings its own words.** Five decks and 1,500 words, written in Ukrainian by hand, not translated: everyday words, animals, professions, films and series, and a hard deck.
+
+## How it treats you
+
+- **Works offline.** Nothing in version 1.0 needs the network.
+- **No ads.** No ad will ever interrupt a round, and version 1.0 has none at all.
+- **No account, no tracking.** There is no sign-up and no analytics. Version 1.0 sends nothing anywhere.
+- **Free at the start.** Version 1.0 sells nothing: 750 words in four decks, and a mix of all four, are open to everybody.
+
+## What comes after 1.0
+
+- **A deck about your own crowd.** Type a topic, such as a friend's birthday or your office, and get a deck of words about it, saved on the phone and playable offline from then on. This is not in the app yet.
+- **Polish and English.** Each language gets its own decks, written in that language and never translated.
+
+## What it is not
+
+Zagaday is not an online game: everybody plays in one room, on one phone that is passed around.
+
+## Status
+
+In development; not yet in the App Store or on Google Play. The game speaks Ukrainian first. The game's repositories are private.
 
 ---
 
-## 🎯 What we're building
-
-**Zagaday** — an offline-first party word game (explain-the-word, team vs team) with two things no competitor has:
-
-1. **AI-generated decks for *your* crowd.** Type "Olia's bachelorette party", "IT company offsite" or "dorm floor 3" — get a deck of 40–60 words that's actually about *you*. Generated once, stored locally, playable offline forever.
-2. **Design where the word is the interface.** One word fills the screen. Typography *is* the product. Risograph-print aesthetic — saturated inks, layer offset, paper grain — instead of the gradient-cartoon look every clone ships with.
-
-And one thing we refuse to do: **no ads mid-round, ever.** A party game interrupted by an ad never gets opened again.
-
-## 📦 Repositories
-
-| Repo | What | Status |
-|---|---|---|
-| [`ios-app`](https://github.com/zagaday/ios-app) | iOS app — Swift 6, SwiftUI, SwiftData, StoreKit 2 | 🚧 Planning → MVP |
-| [`android-app`](https://github.com/zagaday/android-app) | Android app — Kotlin, Jetpack Compose, Room | 📋 Planned (after iOS ships) |
-| [`web-app`](https://github.com/zagaday/web-app) | Landing page, legal & support site | 📋 Planned |
-| [`backend`](https://github.com/zagaday/backend) | Python/FastAPI service — AI deck generation, entitlements, moderation | 📋 Planned (needed from stage 3) |
-| [`docs`](https://github.com/zagaday/docs) | 📖 **Product documentation** — spec, design system, content guidelines | ✅ Source of truth |
-
-> **New here?** Start with [`docs`](https://github.com/zagaday/docs) — the platform-neutral product specification. Every code repository plans its own work in its own independent GitHub Project.
-
-## 🗺 Roadmap
-
-| Stage | Scope |
-|---|---|
-| 0 | Design mockups + 4 Ukrainian decks × 150 words |
-| 1 | iOS MVP: local pass-and-play, offline, TestFlight |
-| 2 | StoreKit 2, themed decks, App Store release |
-| 3 | **AI deck generation + Pro subscription** — the differentiator |
-| 4 | Polish + English localization & decks |
-| 5 | Android |
-| 6 | Online mode — only if traction proves it |
-
-## 🌍 Languages
-
-Ukrainian first 🇺🇦 — because in a word game, deck quality *is* the product, and quality needs a native eye. Polish and English next. Decks are never translated — each language gets its own culturally-native content.
-
----
-
-<p align="center"><sub>© Zagaday. All rights reserved. Built by <a href="https://github.com/AKogut">Andrii Kohut</a>.</sub></p>
+<p align="center"><sub>Zagaday is a <b>Kogut Studios</b> game · © 2026 Andrii Kohut. All rights reserved.</sub></p>

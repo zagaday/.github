@@ -1,0 +1,40 @@
+name: Task
+description: A unit of work with observable acceptance criteria
+labels: ["type: task"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem, and what breaks if this is not done.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What to produce or do. Say what is out of scope if it is not obvious.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes someone else can check, as checkboxes. Name the tests that prove them.
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: What blocks this and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Documents, decision records, designs.
