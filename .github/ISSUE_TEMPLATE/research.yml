@@ -1,0 +1,44 @@
+name: Research
+description: An investigation that ends in a written finding
+labels: ["type: research"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The question to answer, and the decision it feeds.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The method (sources, experiments or interviews), a time box, and what is out of scope.
+      value: |
+        Method:
+        Time box:
+        Out of scope:
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes someone else can check, as checkboxes.
+      value: |
+        - [ ] Findings are written into the documentation with sources and the month they were checked
+        - [ ] A recommendation is stated
+        - [ ] Follow-up issues are filed
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: What blocks this and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Documents, decision records, starting sources.
